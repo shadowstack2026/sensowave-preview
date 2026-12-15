@@ -1,0 +1,3 @@
+# Preview. Indexing is prevented by noindex in every page.
+User-agent: *
+Allow: /
